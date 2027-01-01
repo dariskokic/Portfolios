@@ -72,6 +72,10 @@ h1 { font-size: 5vw; }
 
 h2 { font-size: 3vw; text-align: center}
 
+img {
+    border-radius: 1vw;
+}
+
 /* ---- Animations ---- */
 
 /* Navbar */
@@ -99,7 +103,7 @@ nav ul a:hover {
     justify-content: space-around;
     height: 100vh;
 
-    background: linear-gradient(color-mix(in srgb, var(--primary-color) 25%, transparent), rgba(0,0,0,0));
+    background: linear-gradient(color-mix(in srgb, var(--primary-color) 50%, transparent), rgba(0,0,0,0));
 }
 
 .hero img { width: 5vw; }
@@ -149,17 +153,20 @@ nav ul a:hover {
     box-shadow: 0 5px 1vw var(--accent-color);
     border-radius: 1vw;
     margin: 0 5vw 3vw 5vw;
-    padding: 2vw;
+    padding: 0.5vw;
 }
 
-.column {
+.column-body {
     display: flex;
     justify-content: space-between;
 }
 
+.column {
+    flex: 1;
+}
+
 .active {
     color: var(--primary-color);
-    text-decoration: underline;
 }
 
 
